@@ -1,17 +1,19 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Zaaf Hachem Rachid. I build the board, the backend and the app. Diagram: an ESP32 device sends data by LoRa radio to a backend, which feeds web, mobile and desktop apps.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Hey, I'm Rachid. I build things, from the circuit board to the app on your screen. Diagram: an ESP32 device sends data by LoRa radio to a backend, which feeds web, mobile and desktop apps.">
 </picture>
 
 <p align="center">
+  <a href="https://zhr-01.vercel.app/"><img src="https://img.shields.io/badge/See_my_portfolio-ff9d55?style=for-the-badge&logo=vercel&logoColor=14110f" alt="See my portfolio"></a>
+  <a href="https://linkedin.com/in/hachem-rachid-zaaf-9b7125183"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:rachidzaaf9@gmail.com"><img src="https://img.shields.io/badge/Email_me-b9510f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
   <a href="https://discord.com/users/ra_ed_4"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://crates.io/crates/projm"><img src="https://img.shields.io/crates/d/projm?style=for-the-badge&logo=rust&label=projm%20downloads&color=0d7c70" alt="projm downloads on crates.io"></a>
+  <a href="https://crates.io/crates/projm"><img src="https://img.shields.io/crates/d/projm?style=for-the-badge&logo=rust&label=projm%20downloads&color=b9510f" alt="projm downloads on crates.io"></a>
 </p>
 
-## Hi, I'm Rachid
+## About me
 
-I'm a developer from Algeria and a master's student (M1 Intelligent Systems) at Université Ahmed Draia in Adrar. I started with low-level systems and Rust, so I like to know what happens under each layer.
+I'm Zaaf Hachem Rachid, a developer from Algeria and a master's student (M1 Intelligent Systems) at Université Ahmed Draia in Adrar. I started with low-level systems and Rust, so I like to know what happens under each layer.
 
 Most of what I build is for people around me: clinics, driving schools, shops, gyms and farms. That often means Algerian payment cards, and software that keeps working when the internet doesn't.
 
@@ -20,16 +22,20 @@ I also lead two student clubs:
 - **Pioneers CS Club**, where I organized Hackathon AI Day Adrar 2026
 - **Aerospace & Astronomy Club**, where we work on rocket telemetry and search-and-rescue drones
 
-## What I'm building now
+## Main projects
 
-| Project | Who it's for | What it does |
+| Project | What it does | Status |
 | :-- | :-- | :-- |
-| 🏥 **MedLink** | Doctors, patients, pharmacies | Connects all three on one platform, with payment by EDAHABIA and CIB cards |
-| 🚗 **[DriveTrack](https://github.com/ZAAFHachemrachid/DriveTrack)** | Driving schools | Follows each student from the first lesson to the licence |
-| 🛒 **Adrar Market POS** | Local shops | Sells offline, then syncs when the connection returns |
+| 🏥 **MedLink** | Connects doctors, patients and pharmacies: digital prescriptions, health records and pharmacy stock, in Arabic, French and English | In production |
+| 🏪 **H47** | Online store, admin dashboard and barcode tools for an Algerian tech shop | Live |
+| 📐 **P13 Plat** | Tells plasterers how much material a suspended ceiling needs, and what it costs in dinars | Live |
+| 🚗 **[DriveTrack](https://github.com/ZAAFHachemrachid/DriveTrack)** | Student files, quizzes and lessons for driving schools | In progress |
+| 🛒 **Adrar Market POS** | Checkout for local shops that sells offline and syncs later | In progress |
+
+**[See all my projects, with case studies →](https://zhr-01.vercel.app/projects)**
 
 <details>
-<summary><b>How they work inside</b></summary>
+<summary><b>How three of them work inside</b></summary>
 <br>
 
 **MedLink**
@@ -69,7 +75,8 @@ cargo install projm
 
 ## Hardware and AI
 
-- 🌿 **Green Guidance:** farm monitoring with two ESP32-S3 boards that talk over LoRa radio. They run Rust with Embassy, move servos remotely and report to a live dashboard.
+- 🌿 **Green Guidance:** farmers check soil and plants, and open or close the water, from their phone. Two ESP32-S3 boards running Rust with Embassy talk over LoRa radio.
+- 🚁 **Drone test stand:** shows live sensor data while a drone is tested, records each session and exports a PDF report.
 - 🔥 **Fire detection:** YOLO models trained on the D-Fire dataset, reaching 92–96% mAP@50. The small one runs on a Jetson Nano, the large one on a ground server.
 - 🏋️ **GymOS:** runs a gym, its coffee shop and its gaming station, with chip entry for members and thermal receipt printing.
 
@@ -90,10 +97,10 @@ Currently learning: async Rust on ESP32, syncing data between devices, and Arabi
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ZAAFHachemrachid&bg_color=121824&color=a9b3c4&line=f2a541&point=5cc8b8&area=true&area_color=f2a541&hide_border=true&radius=16">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZAAFHachemrachid&bg_color=eaf0f5&color=4b5a6e&line=b9510f&point=0d7c70&area=true&area_color=b9510f&hide_border=true&radius=16" width="100%" alt="Graph of my recent GitHub contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ZAAFHachemrachid&bg_color=14110f&color=b8aca0&line=ff9d55&point=ffc56b&area=true&area_color=ff9d55&hide_border=true&radius=16">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZAAFHachemrachid&bg_color=fbf7f2&color=665a50&line=d9570b&point=a34a08&area=true&area_color=d9570b&hide_border=true&radius=16" width="100%" alt="Graph of my recent GitHub contributions">
 </picture>
 
 ## Work with me
 
-I'm open to Rust backends, ESP32 and LoRa projects, computer vision, and software for the Algerian market. Write to **[rachidzaaf9@gmail.com](mailto:rachidzaaf9@gmail.com)** and tell me what you want to build.
+I'm open to Rust backends, ESP32 and LoRa projects, computer vision, and software for the Algerian market. Write to **[rachidzaaf9@gmail.com](mailto:rachidzaaf9@gmail.com)** or use the [contact form on my portfolio](https://zhr-01.vercel.app/contact), and tell me what you want to build.
