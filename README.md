@@ -75,14 +75,14 @@ cargo install projm
 
 ## What I work with
 
-| | | Also |
+| Area | Tools | Names |
 | :-- | :-- | :-- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=rust,ts,py,cpp,c" height="40" alt="Rust, TypeScript, Python, C++, C"> | |
-| **Apps** | <img src="https://skillicons.dev/icons?i=react,svelte,tauri,tailwind" height="40" alt="React, Svelte, Tauri, Tailwind CSS"> | TanStack, shadcn/ui |
-| **Backend** | <img src="https://skillicons.dev/icons?i=postgres,sqlite,docker" height="40" alt="PostgreSQL, SQLite, Docker"> | Hono, Axum, SurrealDB |
-| **AI and vision** | <img src="https://skillicons.dev/icons?i=tensorflow,opencv" height="40" alt="TensorFlow, OpenCV"> | YOLO |
-| **Hardware** | | ESP32, LoRa, Embassy |
-| **Daily setup** | <img src="https://skillicons.dev/icons?i=arch,neovim,git" height="40" alt="Arch Linux, Neovim, Git"> | |
+| **Languages** | <img src="https://skillicons.dev/icons?i=rust,ts,py,cpp,c" height="40" alt="Rust, TypeScript, Python, C++, C"> | Rust, TypeScript, Python, C++, C |
+| **Apps** | <img src="https://skillicons.dev/icons?i=react,svelte,tauri,tailwind" height="40" alt="React, Svelte, Tauri, Tailwind CSS">&nbsp;<img src="assets/icons/tanstack.svg" height="40" alt="TanStack" title="TanStack">&nbsp;<img src="assets/icons/shadcnui.svg" height="40" alt="shadcn/ui" title="shadcn/ui"> | React, Svelte, Tauri,<br>Tailwind CSS, TanStack, shadcn/ui |
+| **Backend** | <img src="assets/icons/hono.svg" height="40" alt="Hono" title="Hono">&nbsp;<img src="assets/icons/axum.svg" height="40" alt="Axum" title="Axum">&nbsp;<img src="https://skillicons.dev/icons?i=postgres,sqlite" height="40" alt="PostgreSQL, SQLite">&nbsp;<img src="assets/icons/surrealdb.svg" height="40" alt="SurrealDB" title="SurrealDB">&nbsp;<img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker"> | Hono, Axum, PostgreSQL,<br>SQLite, SurrealDB, Docker |
+| **AI and vision** | <img src="assets/icons/yolo.svg" height="40" alt="YOLO" title="YOLO">&nbsp;<img src="https://skillicons.dev/icons?i=tensorflow,opencv" height="40" alt="TensorFlow, OpenCV"> | YOLO, TensorFlow, OpenCV |
+| **Hardware** | <img src="assets/icons/esp32.svg" height="40" alt="ESP32" title="ESP32">&nbsp;<img src="assets/icons/lora.svg" height="40" alt="LoRa" title="LoRa">&nbsp;<img src="assets/icons/embassy.svg" height="40" alt="Embassy" title="Embassy"> | ESP32, LoRa, Embassy |
+| **Daily setup** | <img src="https://skillicons.dev/icons?i=arch,neovim,git" height="40" alt="Arch Linux, Neovim, Git"> | Arch Linux, Neovim, Git |
 
 Currently learning: async Rust on ESP32, syncing data between devices, and Arabic language processing.
 
