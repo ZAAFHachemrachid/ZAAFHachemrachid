@@ -104,15 +104,8 @@ Currently learning: async Rust on ESP32, syncing data between devices, and Arabi
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/zhr-dark.svg">
-  <img src="assets/zhr-light.svg" width="100%" alt="ZHR spelled in orange squares">
-</picture>
-
-<p align="center"><sub>My initials in sand, just for fun. My real commit history is below.</sub></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZAAFHachemrachid/ZAAFHachemrachid/output/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/ZAAFHachemrachid/ZAAFHachemrachid/output/contributions-light.svg" width="100%" alt="My real GitHub contributions over the last year">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZAAFHachemrachid/ZAAFHachemrachid/output/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/ZAAFHachemrachid/ZAAFHachemrachid/output/activity-light.svg" width="100%" alt="My real GitHub contributions over the last year, taking turns with my initials, ZHR">
 </picture>
 
 ## Work with me
