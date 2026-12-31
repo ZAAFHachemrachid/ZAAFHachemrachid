@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 210 820 188" role="img" aria-labelledby="a b">
+<title id="a">How my work fits together</title><desc id="b">A sensor board sends data by LoRa radio to a backend, which feeds web, desktop and mobile apps.</desc>
+<style>
+text{font-family:-apple-system,"Segoe UI",Ubuntu,"Noto Sans",Helvetica,Arial,sans-serif;fill:#1d1815}
+.n{font-size:50px;font-weight:700;letter-spacing:-1px}.p{font-size:22px;fill:#665a50}
+.t{font-size:20px;font-weight:650;text-anchor:middle}.s{font-size:16px;fill:#665a50;text-anchor:middle}.w{font-size:16px;fill:#a34a08;text-anchor:middle;font-weight:600}
+.card{fill:#ffffff;stroke:#dccfc2;stroke-width:1.500}.st{fill:none;stroke:#1d1815;stroke-width:2.500;stroke-linecap:round}
+.led{fill:#d9570b;animation:b 3s infinite}.dot{fill:#a34a08}
+.graph{fill:none;stroke:#d9570b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:110;animation:g 6s infinite}
+.wave{fill:none;stroke:#a34a08;stroke-width:3;stroke-linecap:round;animation:w 3s infinite}.w2{animation-delay:.25s}.w3{animation-delay:.5s}
+.wire{stroke:#dccfc2;stroke-width:2.500;stroke-dasharray:3 7;stroke-linecap:round}.pk{fill:#a34a08;animation:m 3s infinite linear}
+@keyframes b{0%,30%,100%{opacity:1}15%{opacity:.25}}
+@keyframes w{0%,60%,100%{opacity:.3}20%{opacity:1}}
+@keyframes m{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(70px);opacity:0}}
+@keyframes g{0%{stroke-dashoffset:110}35%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.n{font-family:Georgia,"Times New Roman","Noto Serif",serif;font-weight:400;font-size:44px;letter-spacing:0}.spin{animation:sp 24s infinite linear}@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<g transform="translate(48 218)"><rect width="190" height="172" rx="12" class="card"/><g class="st"><rect x="72" y="24" width="46" height="46" rx="5"/><path d="M82 24v-9M95 24v-9M108 24v-9M82 79v-9M95 79v-9M108 79v-9M72 34h-9M72 47h-9M72 60h-9M127 34h-9M127 47h-9M127 60h-9"/></g><circle cx="95" cy="47" r="6" class="led"/><text x="95" y="112" class="t">Device</text><text x="95" y="135" class="s">ESP32-S3, sensors</text><text x="95" y="155" class="s">Rust, C++</text></g>
+<g transform="translate(355 218)"><rect width="190" height="172" rx="12" class="card"/><g class="st"><rect x="62" y="17" width="66" height="19" rx="4"/><rect x="62" y="40" width="66" height="19" rx="4"/><rect x="62" y="63" width="66" height="19" rx="4"/><path d="M88 26.500h30M88 49.500h30M88 72.500h30"/></g><g class="dot"><circle cx="74" cy="26.500" r="3"/><circle cx="74" cy="49.500" r="3"/><circle cx="74" cy="72.500" r="3"/></g><text x="95" y="112" class="t">Backend</text><text x="95" y="135" class="s">Hono, Axum</text><text x="95" y="155" class="s">PostgreSQL</text></g>
+<g transform="translate(662 218)"><rect width="190" height="172" rx="12" class="card"/><g class="st"><rect x="52" y="17" width="86" height="64" rx="6"/><path d="M52 32h86"/></g><polyline points="62,69 76,58 88,63 102,46 114,54 128,41" class="graph"/><text x="95" y="112" class="t">Apps</text><text x="95" y="135" class="s">Web and mobile</text><text x="95" y="155" class="s">Desktop with Tauri</text></g>
+<g><path class="wave" d="M272 290q9 14 0 28"/><path class="wave w2" d="M288 280q17 24 0 48"/><path class="wave w3" d="M304 270q25 34 0 68"/><text x="296" y="366" class="w">LoRa</text></g>
+<g><path class="wire" d="M560 304H647"/><circle class="pk" cx="567" cy="304" r="6"/><text x="603" y="336" class="w">API</text></g>
+</svg>
