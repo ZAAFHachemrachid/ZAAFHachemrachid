@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Hey, I'm Rachid. I build things, from the circuit board to the app on your screen. Diagram: an ESP32 device sends data by LoRa radio to a backend, which feeds web, mobile and desktop apps.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/desert-dark.svg">
+  <img src="assets/desert-light.svg" width="100%" alt="Hey, I'm Rachid. I build things, from the circuit board to the app on your screen. Pixel art of a desert at Adrar, Algeria, crumbling into the page below.">
 </picture>
 
 <p align="center">
@@ -21,6 +21,13 @@ I also lead two student clubs:
 
 - **Pioneers CS Club**, where I organized Hackathon AI Day Adrar 2026
 - **Aerospace & Astronomy Club**, where we work on rocket telemetry and search-and-rescue drones
+
+### How my work fits together
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/layers-dark.svg">
+  <img src="assets/layers-light.svg" width="100%" alt="An ESP32 device sends data by LoRa radio to a backend, which feeds web, mobile and desktop apps.">
+</picture>
 
 ## Main projects
 
@@ -97,8 +104,15 @@ Currently learning: async Rust on ESP32, syncing data between devices, and Arabi
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ZAAFHachemrachid&bg_color=14110f&color=b8aca0&line=ff9d55&point=ffc56b&area=true&area_color=ff9d55&hide_border=true&radius=16">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZAAFHachemrachid&bg_color=fbf7f2&color=665a50&line=d9570b&point=a34a08&area=true&area_color=d9570b&hide_border=true&radius=16" width="100%" alt="Graph of my recent GitHub contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/zhr-dark.svg">
+  <img src="assets/zhr-light.svg" width="100%" alt="ZHR spelled in orange squares">
+</picture>
+
+<p align="center"><sub>My initials in sand, just for fun. My real commit history is below.</sub></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZAAFHachemrachid/ZAAFHachemrachid/output/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/ZAAFHachemrachid/ZAAFHachemrachid/output/contributions-light.svg" width="100%" alt="My real GitHub contributions over the last year">
 </picture>
 
 ## Work with me
